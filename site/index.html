@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Turn structured meeting notes into a decision log with owners and due dates for follow-up actions."><title>Meeting Decision Log</title>
+<link rel="stylesheet" href="./style.css"><script type="module" src="./app.js"></script></head>
+<body><main><header><p class="eyebrow">Team coordination</p><h1>Leave with decisions and owners.</h1><p>Turn structured meeting notes into a decision log with owners and due dates for follow-up actions.</p></header>
+<div class="grid"><section class="panel editor"><h2>Meeting notes</h2><label for="field-0">Meeting name</label><textarea id="field-0" rows="2" maxlength="24000" aria-describedby="help-0"></textarea><p class="help" id="help-0">Use a label that makes this note easy to find.</p><label for="field-1">Decisions and actions</label><textarea id="field-1" rows="10" maxlength="24000" aria-describedby="help-1"></textarea><p class="help" id="help-1">Use Decision | Summary or Action | Owner | YYYY-MM-DD | Task. One record per line.</p>
+<div class="actions"><button id="run">Build decision log</button><button id="sample" class="secondary">Load example</button></div></section>
+<section class="panel"><h2>Handoff Markdown</h2><pre id="output">Load the example or enter your own material.</pre>
+<button id="export" disabled>Download Markdown</button></section></div>
+<p role="status" id="status"></p>
+<footer><label><input id="show-credit" type="checkbox" checked> Show template credit</label>
+<a id="credit" href="https://github.com/skdas20/meeting-decision-log">Built with meeting-decision-log by skdas20</a></footer>
+</main></body></html>

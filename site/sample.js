@@ -1,0 +1,1 @@
+export const sample = ["Demo planning", "Decision | Use the recorded workflow if the connection drops.\nAction | Demo lead | 2026-12-04 | Rehearse the fallback.\nAction | Editor | 2026-12-05 | Check captions."];

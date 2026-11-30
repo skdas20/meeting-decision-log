@@ -1,0 +1,8 @@
+# Meeting Decision Log
+
+> Turn structured meeting notes into a decision log with owners and due dates for follow-up actions.
+
+- [Demo](https://skdas20.github.io/meeting-decision-log/)
+- [Source and setup](https://github.com/skdas20/meeting-decision-log)
+
+Static browser tool. Node.js 24 builds and tests the site. MIT license.
